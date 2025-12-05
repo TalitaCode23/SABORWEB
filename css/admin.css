@@ -1,0 +1,65 @@
+body {
+  background-color: #FFBD59;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.editar-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.editar-box h2 {
+  text-align: center;
+  color: #d35400;
+  margin-bottom: 20px;
+}
+
+.editar-box input[type="text"],
+.editar-box input[type="number"],
+.editar-box textarea,
+.editar-box input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.editar-box textarea {
+  height: 80px;
+}
+
+.editar-box button {
+  width: 100%;
+  padding: 12px;
+  background-color: #d35400;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.editar-box button:hover {
+  background-color: #a94000;
+}
+
+a {
+  display: block;
+  margin-top: 10px;
+  color: red;
+  text-align: center;
+}
